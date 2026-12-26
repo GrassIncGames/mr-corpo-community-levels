@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="orthogonal" renderorder="right-down" width="21" height="7" tilewidth="50" tileheight="50" infinite="0" nextlayerid="3" nextobjectid="6">
+ <tileset firstgid="1" source="res://tilesets/office/office.tsx"/>
+ <layer id="1" name="Map" width="21" height="7">
+  <properties>
+   <property name="music" value="platform_8"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,133,134,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,149,150,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,49,49,49,49,49,49,49,49,49,49,49,49,49,49,49,49,49,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="Obiekty">
+  <object id="1" type="exit" x="150" y="152.999877929688"/>
+  <object id="4" type="player" x="425" y="199.00016784668"/>
+  <object id="5" type="player_look_at" x="625" y="190.000152587891"/>
+ </objectgroup>
+</map>
